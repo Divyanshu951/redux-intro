@@ -10,8 +10,6 @@ function formatCurrency(value) {
 function BalanceDisplay({ balance }) {
   const isLoading = useSelector((state) => state.account.isLoading);
 
-  console.log(isLoading);
-
   return (
     <div className="balance">
       {isLoading ? "Loading..." : formatCurrency(balance)}
